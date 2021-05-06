@@ -4,7 +4,16 @@
 
 APIs tend to expose endpoints that handle object identifiers, creating a wide attack surface Level Access Control issue. Object level authorization checks should be considered in every function that accesses a data source using an input from the user.
 
+Examples
+*  T-Mobile API Breach 2017
+Once authenticated, customer's phone number is being cached by its website. When the website interacts with its backend, the phone is automatically populated from cache and forwarded to its backend to retrieve's customer's private information by a API request. Its backend doesn't perform any authorization to see whether the customer actually owns the phone number.
 
+You can hijack T-Mobile's other customer's phone number with this vulnerability with this steps.
+    1. Login T-Mobile with your own information and phone number, 333-222-1111.
+    2. Once authenticated, you change its API parameter [phone number] directly via Burp Suites to other known T-Mobile customer phone number, for example, 333-222-2222 to retrieve that customer's private information.
+    3. Call T-Mobile customer support by ordering a new sim card for the phone 333-222-2222 with its private information obtained.
+    4. Once activated the sim card, every call coming to 333-222-2222 will be coming to you.  Now, your hijacking is successful!
+    5. With the hijacked phone, your can get into the customer's other account with MFA enabled.
 
 # API2:2019 Broken User Authentication
 
