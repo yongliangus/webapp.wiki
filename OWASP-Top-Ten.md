@@ -4,6 +4,8 @@ Injection flaws, such as SQL, NoSQL, OS, and LDAP injection, occur when untruste
 
 # A2:2017-Broken Authentication
 
+`API2:2019 Broken User Authentication`
+
 Application functions related to authentication and session management are often implemented incorrectly, allowing attackers to compromise passwords, keys, or session tokens, or to exploit other implementation flaws to assume other users’ identities temporarily or permanently.
 
 # A3:2017-Sensitive Data Exposure
