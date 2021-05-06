@@ -42,7 +42,7 @@ Steps:
 
 Quite often, APIs do not impose any restrictions on the size or number of resources that can be requested by the client/user. Not only can this impact the API server performance, leading to Denial of Service (DoS), but also leaves the door open to authentication flaws such as brute force.
 
-## [Kubernetes API server DoS (2019)](https://sysdig.com/blog/detecting-the-kubernetes-api-server-dos-vulnerability-cve-2019-1002100/)
+## [Kubernetes API server DoS (2019)](https://stackoverflow.com/questions/58129150/security-yaml-bomb-user-can-restart-kube-api-by-sending-configmap)
 
 # API5:2019 Broken Function Level Authorization
 
