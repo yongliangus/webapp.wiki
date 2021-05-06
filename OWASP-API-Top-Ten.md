@@ -31,6 +31,9 @@ Balboa smart hot tubs’ APIs are extremely vulnerable:
 
 Looking forward to generic implementations, developers tend to expose all object properties without considering their individual sensitivity, relying on clients to perform the data filtering before displaying it to the user.
 
+## [Uber account takeover (2019)](https://www.forbes.com/sites/daveywinder/2019/09/12/uber-confirms-account-takeover-vulnerability-found-by-forbes-30-under-30-honoree/?sh=332d7bcf9b87)
+
+
 # API4:2019 Lack of Resources & Rate Limiting
 
 Quite often, APIs do not impose any restrictions on the size or number of resources that can be requested by the client/user. Not only can this impact the API server performance, leading to Denial of Service (DoS), but also leaves the door open to authentication flaws such as brute force.
