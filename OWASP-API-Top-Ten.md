@@ -18,8 +18,14 @@ You can hijack T-Mobile's other customer's phone number with this vulnerability 
 
 Authentication mechanisms are often implemented incorrectly, allowing attackers to compromise authentication tokens or to exploit implementation flaws to assume other user’s identities temporarily or permanently. Compromising a system’s ability to identify the client/user, compromises API security overall.
 
-## Balboa Hot Tubs (2018)
+## [Balboa Hot Tubs 2018](https://apisecurity.io/issue-14-hacked-hot-tubs-airlines-trading-sites-json-encoding-best-practices/)
 
+Balboa smart hot tubs’ APIs are extremely vulnerable:
+
+* The APIs are “protected” with a shared hardcoded password.
+* The mobile app controlling the hot tub is invoking the hot tub’s API over the internet.
+* Each hot tub comes with an unprotected WiFi hotspot.
+* The APIs use the WiFi hotspot ID as the device identifier.
 
 # API3:2019 Excessive Data Exposure
 
