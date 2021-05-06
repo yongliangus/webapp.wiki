@@ -7,7 +7,7 @@ APIs tend to expose endpoints that handle object identifiers, creating a wide at
 ## T-Mobile API Breach 2017
 Once authenticated, customer's phone number is being cached by its website. When the website interacts with its backend, the phone is automatically populated from cache and forwarded to its backend to retrieve's customer's private information by a API request. Its backend doesn't perform any authorization to see whether the customer actually owns the phone number (used as ID).
 
-You can hijack T-Mobile's other customer's phone number with this vulnerability with this steps.
+Steps:
 *   Login T-Mobile with your own information and phone number, 333-222-1111.
 *   Once authenticated, you change its API parameter [phone number] directly via Burp Suites to other known T-Mobile customer phone number, for example, 333-222-2222 to retrieve that customer's private information.
 *   Call T-Mobile customer support by ordering a new sim card for the phone 333-222-2222 with its private information obtained.
@@ -32,6 +32,10 @@ Balboa smart hot tubs’ APIs are extremely vulnerable:
 Looking forward to generic implementations, developers tend to expose all object properties without considering their individual sensitivity, relying on clients to perform the data filtering before displaying it to the user.
 
 ## [Uber account takeover (2019)](https://www.forbes.com/sites/daveywinder/2019/09/12/uber-confirms-account-takeover-vulnerability-found-by-forbes-30-under-30-honoree/?sh=332d7bcf9b87)
+
+Steps:
+* Call API "addDriver" to add a Uber driver without permission and a valid user id is being returned, xxxx.
+* Call API "getConsentScreenDetails" with the Uber driver id, xxxx and all the driver's private information will be returned (171 lines of info) including a token which can be used for its mobile app.  With the token, you can fully control the driver's account.  
 
 
 # API4:2019 Lack of Resources & Rate Limiting
