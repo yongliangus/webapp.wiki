@@ -1,4 +1,4 @@
-90% internet traffic will be API traffic!
+**`90% internet traffic will be API traffic!`**
 
 # API1:2019 Broken Object Level Authorization
 
