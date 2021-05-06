@@ -5,7 +5,7 @@
 APIs tend to expose endpoints that handle object identifiers, creating a wide attack surface Level Access Control issue. Object level authorization checks should be considered in every function that accesses a data source using an input from the user.
 
 ## T-Mobile API Breach 2017
-Once authenticated, customer's phone number is being cached by its website. When the website interacts with its backend, the phone is automatically populated from cache and forwarded to its backend to retrieve's customer's private information by a API request. Its backend doesn't perform any authorization to see whether the customer actually owns the phone number.
+Once authenticated, customer's phone number is being cached by its website. When the website interacts with its backend, the phone is automatically populated from cache and forwarded to its backend to retrieve's customer's private information by a API request. Its backend doesn't perform any authorization to see whether the customer actually owns the phone number (used as ID).
 
 You can hijack T-Mobile's other customer's phone number with this vulnerability with this steps.
 *   Login T-Mobile with your own information and phone number, 333-222-1111.
@@ -17,6 +17,9 @@ You can hijack T-Mobile's other customer's phone number with this vulnerability 
 # API2:2019 Broken User Authentication
 
 Authentication mechanisms are often implemented incorrectly, allowing attackers to compromise authentication tokens or to exploit implementation flaws to assume other user’s identities temporarily or permanently. Compromising a system’s ability to identify the client/user, compromises API security overall.
+
+## Balboa Hot Tubs (2018)
+
 
 # API3:2019 Excessive Data Exposure
 
