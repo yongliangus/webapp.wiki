@@ -1,4 +1,22 @@
-msfconsole
+yoliang@YOLIANG-YAZVF:~$ msfconsole
+[!] The following modules could not be loaded!../
+[!]     /opt/metasploit-framework/embedded/framework/modules/auxiliary/gather/office365userenum.py
+[!] Please see /home/yoliang/.msf4/logs/framework.log for details.
+...
+                        Press SPACE BAR to continue
+
+
+
+       =[ metasploit v6.0.42-dev-                         ]
++ -- --=[ 2122 exploits - 1137 auxiliary - 361 post       ]
++ -- --=[ 592 payloads - 45 encoders - 10 nops            ]
++ -- --=[ 8 evasion                                       ]
+
+Metasploit tip: Adapter names can be used for IP params
+set LHOST eth0
+
+msf6 >
+
 
 msf6 > search Apache Struts Remote Code Execution
 
