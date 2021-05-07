@@ -113,6 +113,8 @@ Injection flaws, such as SQL, NoSQL, Command Injection, etc., occur when untrust
 
 APIs tend to expose more endpoints than traditional web applications, making proper and updated documentation highly important. Proper hosts and deployed API versions inventory also play an important role to mitigate issues such as deprecated API versions and exposed debug endpoints.
 
+## JustDial (2019)  Old API v1 that has no authentication but has access to production database.
+
 # API10:2019 Insufficient Logging & Monitoring
 
 Insufficient logging and monitoring, coupled with missing or ineffective integration with incident response, allows attackers to further attack systems, maintain persistence, pivot to more systems to tamper with, extract, or destroy data. Most breach studies demonstrate the time to detect a breach is over 200 days, typically detected by external parties rather than internal processes or monitoring.
