@@ -119,3 +119,11 @@ Old API v1 that has no authentication but has access to production database.
 # API10:2019 Insufficient Logging & Monitoring
 
 Insufficient logging and monitoring, coupled with missing or ineffective integration with incident response, allows attackers to further attack systems, maintain persistence, pivot to more systems to tamper with, extract, or destroy data. Most breach studies demonstrate the time to detect a breach is over 200 days, typically detected by external parties rather than internal processes or monitoring.
+
+## 7-Elven Japan:7Pay
+
+* Payment app
+* Password reset allowed email change if personal details were supplied
+* Attackers used API to try combinations of info for various Japanese citizens
+* 10 was stolen from 900 customers
+
