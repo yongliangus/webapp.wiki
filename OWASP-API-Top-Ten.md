@@ -97,9 +97,9 @@ Security misconfiguration is commonly a result of unsecure default configuration
 
 ## Equaifax
 
-### Unpatched Apache Struts
-### Lack of control of Content-Type HTTP header content
-### Hackers penetrated by sending a crafted header with injection
+* Unpatched Apache Struts
+* Lack of control of Content-Type HTTP header content
+* Hackers penetrated by sending a crafted header with injection
 
 # API8:2019 Injection
 
