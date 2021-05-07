@@ -95,7 +95,7 @@ Overwrite user structure's HasAdminrole to "True".
 
 Security misconfiguration is commonly a result of unsecure default configurations, incomplete or ad-hoc configurations, open cloud storage, misconfigured HTTP headers, unnecessary HTTP methods, permissive Cross-Origin resource sharing (CORS), and verbose error messages containing sensitive information.
 
-## Equifax [CVE-2017-5638 remote code execution, RCE](https://nvd.nist.gov/vuln/detail/CVE-2017-5638)
+## Equifax [CVE-2017-5638 Apache Struts Jakarta Multipart Parser OGNL Injection, remote code execution, RCE](https://nvd.nist.gov/vuln/detail/CVE-2017-5638)
 
 * Unpatched Apache Struts
 * Lack of control of Content-Type HTTP header content
