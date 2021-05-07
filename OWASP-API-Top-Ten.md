@@ -100,6 +100,7 @@ Security misconfiguration is commonly a result of unsecure default configuration
 * Unpatched Apache Struts
 * Lack of control of Content-Type HTTP header content
 * Hackers penetrated by sending a crafted header with injection
+[Apache-0-day-exploited](https://blog.talosintelligence.com/2017/03/apache-0-day-exploited.html)
 
 # API8:2019 Injection
 
