@@ -87,11 +87,19 @@ Binding client provided data (e.g., JSON) to data models, without proper propert
 
 ## [Harbor (2019)](https://unit42.paloaltonetworks.com/critical-vulnerability-in-harbor-enables-privilege-escalation-from-zero-to-admin-cve-2019-16097/)
 
+Docker images
+
 Overwrite user structure's HasAdminrole to "True".
 
 # API7:2019 Security Misconfiguration
 
 Security misconfiguration is commonly a result of unsecure default configurations, incomplete or ad-hoc configurations, open cloud storage, misconfigured HTTP headers, unnecessary HTTP methods, permissive Cross-Origin resource sharing (CORS), and verbose error messages containing sensitive information.
+
+## Equaifax
+
+### Unpatched Apache Struts
+### Lack of control of Content-Type HTTP header content
+### Hackers penetrated by sending a crafted header with injection
 
 # API8:2019 Injection
 
