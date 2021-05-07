@@ -107,7 +107,7 @@ Security misconfiguration is commonly a result of unsecure default configuration
 
 Injection flaws, such as SQL, NoSQL, Command Injection, etc., occur when untrusted data is sent to an interpreter as part of a command or query. The attacker’s malicious data can trick the interpreter into executing unintended commands or accessing data without proper authorization.
 
-## 
+## [Samsung SmartThings Hub (2018)](https://blog.talosintelligence.com/2018/07/samsung-smartthings-vulns.html)
 
 # API9:2019 Improper Assets Management
 
