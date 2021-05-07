@@ -95,7 +95,7 @@ Overwrite user structure's HasAdminrole to "True".
 
 Security misconfiguration is commonly a result of unsecure default configurations, incomplete or ad-hoc configurations, open cloud storage, misconfigured HTTP headers, unnecessary HTTP methods, permissive Cross-Origin resource sharing (CORS), and verbose error messages containing sensitive information.
 
-## Equaifax
+## Equifax
 
 * Unpatched Apache Struts
 * Lack of control of Content-Type HTTP header content
